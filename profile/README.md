@@ -12,8 +12,11 @@ to any Android device.
 
 ## Repositories
 
-_None published yet._ The first tool — a portable GUI + CLI debug client — is in development; this
-index is updated as repositories land.
+- **[Oscura](https://github.com/ObservationPost/Oscura)** — the debug client: a portable GUI + CLI
+  that connects to any family product's debug channel. Source-available (BSL 1.1). *(Scaffold — the
+  client is not yet implemented.)*
+
+This index is updated as repositories land.
 
 ## How it relates to the family
 
