@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/ObservationPost
+    about: Open a Discussion on the relevant repo.
+  - name: Security problem
+    url: https://github.com/ObservationPost/.github/blob/main/SECURITY.md
+    about: Report privately — do not open a public issue.

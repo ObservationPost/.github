@@ -1,0 +1,69 @@
+name: Bug report
+description: Something isn't working
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for the report. Clear, reproducible bugs get fixed fastest."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: What were you debugging
+      description: Which product / debug channel were you connected to (name + version)?
+      placeholder: "e.g. litecontrollerd 0.x, commit abc123"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS
+        - Linux
+        - Raspberry Pi
+        - Windows
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Which surface
+      options:
+        - CLI
+        - GUI
+        - Both
+        - "Not sure"
+    validations:
+      required: true
+  - type: dropdown
+    id: a11y
+    attributes:
+      label: Accessibility impact
+      description: Does this affect screen-reader, keyboard, or non-visual use?
+      options:
+        - "No / not sure"
+        - "Yes — screen reader"
+        - "Yes — keyboard-only"
+        - "Yes — colour / contrast"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tool & version
+      placeholder: "e.g. oscura 0.x, commit abc123"

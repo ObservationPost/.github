@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do while debugging that's hard or impossible today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: false
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety consideration
+      description: Does this touch gating, credentials, the allowlist, or secret handling? If so, how does it stay safe?
+    validations:
+      required: false
+  - type: textarea
+    id: a11y
+    attributes:
+      label: Accessibility consideration
+      description: How should this behave for a screen-reader or keyboard-only user?
+    validations:
+      required: false
