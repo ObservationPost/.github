@@ -5,8 +5,8 @@ interface can't explain why. It is not a product itself; it is the vantage from 
 running system — the observation post you occupy when something is wrong.
 
 Its tools are **clients of the debug-channel contract**: any family product that exposes a debug
-channel (per the [Debugging Doctrine](https://github.com/CommonPractices/design-doctrine) and the
-[debug-channel blueprint](https://github.com/CommonPractices/blueprints)) speaks the same
+channel (per the [Debugging Doctrine](https://github.com/CommonPractices/CommonMind) and the
+[debug-channel blueprint](https://github.com/CommonPractices/CommonFraming)) speaks the same
 root-privileged, break-glass diagnostic protocol — so one tool debugs them all, the way `adb` talks
 to any Android device.
 

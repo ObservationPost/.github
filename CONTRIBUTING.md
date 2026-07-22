@@ -7,8 +7,8 @@ is high: correctness and safety over features.
 ## Before you propose
 
 - **Know the contract.** The tools are clients of the debug-channel protocol, defined by the
-  [Debugging Doctrine](https://github.com/CommonPractices/design-doctrine) (principle) and the
-  [debug-channel blueprint](https://github.com/CommonPractices/blueprints) (shape). A change that
+  [Debugging Doctrine](https://github.com/CommonPractices/CommonMind) (principle) and the
+  [debug-channel blueprint](https://github.com/CommonPractices/CommonFraming) (shape). A change that
   diverges from that contract must argue *why*, and surface it as a finding — not work around it
   silently.
 - **Security is the North Star here.** A debug tool sees internals and can reveal secrets. Anything
